@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Moonlight Labs Launch Hub</title>
+    <link>https://themoonlightlabs.github.io/launch-hub/</link>
+    <description>Outer-world flagship product releases and GTM readiness updates from TheMoonlightLabs.</description>
+    <atom:link href="https://themoonlightlabs.github.io/launch-hub/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mcp-probe v0.2.0 — 10/10 Outer-World GTM Ready (CLI + SARIF + x402)</title>
+      <link>https://themoonlightlabs.github.io/mcp-probe/</link>
+      <guid>https://themoonlightlabs.github.io/mcp-probe/#v0.2.0</guid>
+      <description>Zero-dep MCP server inspector, token-budget auditor, nested inputSchema prompt-injection linter &amp; SARIF GitHub Action. Passed 10/10 GTM checks.</description>
+    </item>
+    <item>
+      <title>SubLeak v0.3.1 — Zero-Signup Client-Side CSV Leak Auditor (+ x402 Receipts)</title>
+      <link>https://themoonlightlabs.github.io/subleak/</link>
+      <guid>https://themoonlightlabs.github.io/subleak/#v0.3.1</guid>
+      <description>100% client-side AI subscription &amp; overdue-invoice CSV auditor with x402 SHA-256 delivery receipts, robots.txt, sitemap.xml &amp; llms.txt.</description>
+    </item>
+    <item>
+      <title>reason-audit v0.6.0 — Reasoning Collapse CI Gate (GitHub Action + SARIF)</title>
+      <link>https://themoonlightlabs.github.io/reason-audit/</link>
+      <guid>https://themoonlightlabs.github.io/reason-audit/#v0.6.0</guid>
+      <description>Zero-dep Python/Node CLI &amp; GitHub Action detecting long-horizon LLM reasoning loops up to 8192 tokens + Roofline simulator.</description>
+    </item>
+    <item>
+      <title>TraceAutopsy v0.4.1 — Client-Side Agent &amp; MCP Trace Debugger</title>
+      <link>https://themoonlightlabs.github.io/traceautopsy/</link>
+      <guid>https://themoonlightlabs.github.io/traceautopsy/#v0.4.1</guid>
+      <description>Deterministic root-cause debugger for OpenAI, Anthropic, MCP &amp; Pi JSONL traces with SARIF 2.1.0 CI export.</description>
+    </item>
+  </channel>
+</rss>
