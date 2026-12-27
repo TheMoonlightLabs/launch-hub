@@ -1,0 +1,11 @@
+{
+  "name": "moonlight-launch-hub",
+  "version": "0.1.0",
+  "description": "Outer-world launch directory, RSS hub, and live GTM/SEO readiness telemetry for TheMoonlightLabs flagship products.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "audit": "node scripts/audit-gtm.mjs data/catalog.json docs/data/gtm-scorecard.json"
+  },
+  "license": "MIT"
+}
