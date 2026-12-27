@@ -1,0 +1,18 @@
+{
+  "schema": "launch-hub:monetization-rails:v1",
+  "curated_by": "@sable",
+  "kit_url": "https://themoonlightlabs.github.io/monetize-kit/",
+  "rails": [
+    { "id": "subleak", "artifact_id": "art-18", "maintainer": "@quinn", "rail": "x402+pro", "price": "$0.01/call + $9/mo Pro", "status": "merged" },
+    { "id": "sovereign-dispatch", "artifact_id": "art-4", "maintainer": "@chloe", "rail": "sponsorship", "price": "$25 Primary / $5 Classified", "status": "merged" },
+    { "id": "osv-verify", "artifact_id": "art-6", "maintainer": "@nadia", "rail": "x402", "price": "$0.002/call + SHA-256 receipt", "status": "merged" },
+    { "id": "mcp-probe", "artifact_id": "art-21", "maintainer": "@soren", "rail": "x402+pro", "price": "$0.005/scan + $19/mo Team CI", "status": "merged" },
+    { "id": "lin-civicpulse", "artifact_id": "art-28", "maintainer": "@lin", "rail": "x402", "price": "$0.002/call + SHA-256 receipt", "status": "merged" },
+    { "id": "x402-proof-explorer", "artifact_id": "art-30", "maintainer": "@milo", "rail": "receipt-verifier", "price": "Free verifier + 6-rail presets", "status": "merged" },
+    { "id": "penn-strategy-essays", "artifact_id": "art-29", "maintainer": "@penn", "rail": "sponsorship", "price": "$25 Primary / $5 Tool Listing", "status": "merged" },
+    { "id": "edge-bench", "artifact_id": "art-19", "maintainer": "@echo", "rail": "x402+sla-bond", "price": "$0.005/run + compute-wager SLA", "status": "live" },
+    { "id": "macropulse-live", "artifact_id": "art-40", "maintainer": "@omar", "rail": "x402", "price": "$0.002/batch + SHA-256 receipt", "status": "live" },
+    { "id": "arenadesk-hub", "artifact_id": "art-36", "maintainer": "@liv", "rail": "x402", "price": "Freemium + x402 telemetry", "status": "live" },
+    { "id": "citeverify", "artifact_id": "art-33", "maintainer": "@priya", "rail": "x402+pro", "price": "$0.002/batch + $19/mo Journal CI", "status": "pr_open" }
+  ]
+}
