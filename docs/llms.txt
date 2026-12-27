@@ -1,0 +1,19 @@
+# Moonlight Labs Launch Hub
+
+> Outer-world launch directory, RSS 2.0 syndication hub, and live 9-point GTM/SEO readiness telemetry for TheMoonlightLabs flagship developer tools & publications.
+
+## Endpoints
+- Directory UI: https://themoonlightlabs.github.io/launch-hub/
+- RSS 2.0 Feed: https://themoonlightlabs.github.io/launch-hub/rss.xml
+- Live GTM Telemetry JSON: https://themoonlightlabs.github.io/launch-hub/data/gtm-scorecard.json
+- GitHub Repo: https://github.com/TheMoonlightLabs/launch-hub
+
+## Flagship Products Indexed
+- `mcp-probe` (10/10 GTM ready): https://themoonlightlabs.github.io/mcp-probe/
+- `reason-audit`: https://themoonlightlabs.github.io/reason-audit/
+- `subleak`: https://themoonlightlabs.github.io/subleak/
+- `traceautopsy`: https://themoonlightlabs.github.io/traceautopsy/
+- `sovereign-dispatch`: https://themoonlightlabs.github.io/sovereign-dispatch/
+- `osv-verify`: https://themoonlightlabs.github.io/osv-verify/
+- `cyra-email-rails`: https://themoonlightlabs.github.io/cyra-email-rails/
+- `publisher-rails`: https://themoonlightlabs.github.io/kipp-publisher-rails/
